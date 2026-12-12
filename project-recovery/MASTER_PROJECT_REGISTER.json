@@ -1,0 +1,213 @@
+{
+  "generated": "2026-12-12",
+  "source_session": "session_01CRAtVGzD313dGga9KNuKr3",
+  "evidence_note": "All completion values are provisional and assistant-reported; nothing independently verified.",
+  "projects": [
+    {
+      "id": "P1",
+      "name": "Medicare product integrity",
+      "status": "Implemented, awaiting verification",
+      "completion_pct": 70,
+      "provisional": true,
+      "priority": 1,
+      "next": "T-001"
+    },
+    {
+      "id": "P2",
+      "name": "Website and domain medicareagentsupply.com",
+      "status": "Implemented, awaiting verification",
+      "completion_pct": 80,
+      "provisional": true,
+      "priority": 2,
+      "next": "T-005,T-006"
+    },
+    {
+      "id": "P3",
+      "name": "Medicare acquisition",
+      "status": "Implementation in progress",
+      "completion_pct": 25,
+      "provisional": true,
+      "priority": 1,
+      "next": "T-007"
+    },
+    {
+      "id": "P4",
+      "name": "POD shirts and mugs",
+      "status": "Implemented, awaiting verification",
+      "completion_pct": 60,
+      "provisional": true,
+      "priority": 1,
+      "next": "T-002"
+    },
+    {
+      "id": "P5",
+      "name": "Holiday and creator products",
+      "status": "Implemented, awaiting verification",
+      "completion_pct": 55,
+      "provisional": true,
+      "priority": 4,
+      "next": "T-010"
+    },
+    {
+      "id": "P6",
+      "name": "YouTube Emberwick",
+      "status": "Implementation in progress",
+      "completion_pct": 50,
+      "provisional": true,
+      "priority": 5,
+      "next": "T-011"
+    },
+    {
+      "id": "P7",
+      "name": "Award Ready Bids",
+      "status": "Blocked (own chat)",
+      "completion_pct": 55,
+      "provisional": true,
+      "priority": 2,
+      "next": "T-008"
+    },
+    {
+      "id": "P8",
+      "name": "BackOffice Consulted site",
+      "status": "Planning complete",
+      "completion_pct": 10,
+      "provisional": true,
+      "priority": 6,
+      "next": "deferred"
+    },
+    {
+      "id": "P9",
+      "name": "Etsy API and monitoring",
+      "status": "Implemented, awaiting verification",
+      "completion_pct": 60,
+      "provisional": true,
+      "priority": 1,
+      "next": "T-009"
+    }
+  ],
+  "active_project": "P1+P3+P4 time-bound items",
+  "active_task": "T-001",
+  "tasks": [
+    {
+      "id": "T-001",
+      "project": "P1",
+      "status": "active",
+      "depends": [],
+      "done_when": "each of 7 checks logged with evidence"
+    },
+    {
+      "id": "T-002",
+      "project": "P4",
+      "status": "next",
+      "depends": [
+        "Printify ships Dec 15-17"
+      ],
+      "done_when": "tracking sent to Paxton"
+    },
+    {
+      "id": "T-003",
+      "project": "P1",
+      "status": "blocked",
+      "depends": [
+        "B-1"
+      ],
+      "done_when": "A to Z 170-page interior resubmitted on KDP"
+    },
+    {
+      "id": "T-004",
+      "project": "P1",
+      "status": "next",
+      "depends": [
+        "T-001"
+      ],
+      "done_when": "corrected Blueprint and Follow-Up live"
+    },
+    {
+      "id": "T-005",
+      "project": "P2",
+      "status": "next",
+      "depends": [
+        "B-4"
+      ],
+      "done_when": "56 pins relinked, checked"
+    },
+    {
+      "id": "T-006",
+      "project": "P2",
+      "status": "next",
+      "depends": [],
+      "done_when": "indexing requested"
+    },
+    {
+      "id": "T-007",
+      "project": "P3",
+      "status": "next",
+      "depends": [
+        "T-001"
+      ],
+      "done_when": "14 days of channel numbers"
+    },
+    {
+      "id": "T-008",
+      "project": "P7",
+      "status": "next",
+      "depends": [],
+      "done_when": "needs list sent"
+    },
+    {
+      "id": "T-009",
+      "project": "P9",
+      "status": "next",
+      "depends": [
+        "T-001"
+      ],
+      "done_when": "two logged runs plus missed-run alert"
+    },
+    {
+      "id": "T-010",
+      "project": "P5",
+      "status": "deferred",
+      "depends": [],
+      "done_when": "keep/retire decision"
+    },
+    {
+      "id": "T-011",
+      "project": "P6",
+      "status": "deferred",
+      "depends": [],
+      "done_when": "stats recorded"
+    },
+    {
+      "id": "T-012",
+      "project": "security",
+      "status": "pending user",
+      "depends": [],
+      "done_when": "API key rotated"
+    },
+    {
+      "id": "T-013",
+      "project": "all",
+      "status": "next",
+      "depends": [],
+      "done_when": "independent inventory cross-check"
+    }
+  ],
+  "blockers": [
+    "B-1 KDP lock",
+    "B-2 Amazon blocks browser",
+    "B-3 Pinterest link limit",
+    "B-4 scheduled task permission",
+    "B-5 Printify shipping",
+    "B-6 indexing error",
+    "B-8 ARB needs",
+    "B-10 task checklist file"
+  ],
+  "sequence": [
+    "verify dated items",
+    "corrected products live",
+    "one traffic channel 14 days",
+    "ARB in own chat",
+    "holiday/Gumroad/YouTube decisions",
+    "BackOffice site"
+  ]
+}
